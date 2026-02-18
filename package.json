@@ -1,0 +1,29 @@
+{
+  "name": "rmlines",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Parse and render reMarkable .rm binary files (v3/v5/v6) to PNG",
+  "main": "index.mjs",
+  "exports": {
+    ".": "./index.mjs"
+  },
+  "files": ["index.mjs", "README.md", "LICENSE"],
+  "keywords": ["remarkable", "rm", "parser", "renderer", "e-ink", "handwriting", "binary", "canvas", "png"],
+  "author": "Matt Benter",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mbenter1/rmlines"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "peerDependencies": {
+    "canvas": ">=2.0.0"
+  },
+  "peerDependenciesMeta": {
+    "canvas": {
+      "optional": true
+    }
+  }
+}
